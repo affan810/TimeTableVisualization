@@ -1,16 +1,44 @@
-# React + Vite
+# Course Timetable Pro 📅
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, high-performance web application for visualizing and managing academic course schedules. Built with React, Vite, and Tailwind CSS v4.
 
-Currently, two official plugins are available:
+## 🚀 Deployment on Vercel
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+To deploy this project on Vercel, follow these steps:
 
-## React Compiler
+1.  **Connect GitHub**: Go to [vercel.com](https://vercel.com) and click "Add New" > "Project".
+2.  **Import Repository**: Select your `TimeTableVisualization` repository.
+3.  **Configure Project**: Vercel should auto-detect the Vite framework. If not, use these settings:
+    - **Framework Preset**: `Vite`
+    - **Build Command**: `npm run build`
+    - **Output Directory**: `dist`
+    - **Install Command**: `npm install`
+4.  **Deploy**: Click "Deploy".
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Your application will be live at a `.vercel.app` URL immediately.
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Automated Timetable Logic**: Pre-loaded with TI-2026-27 elective courses.
+- **Visual Clash Detection**: Automatic red highlighting for overlapping sessions.
+- **Premium UI**: Dark mode support, glassmorphism, and smooth animations.
+- **Mobile Responsive**: Works beautifully on all devices.
+
+## 🛠️ Development
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+```
+
+## 📝 Configuration
+The default timetable is located at `public/timetable.xlsx`. The application is configured to parse this file automatically on load using a custom parser tailored for this specific spreadsheet format.
+
+---
+**Made with Hate by ITUS**
